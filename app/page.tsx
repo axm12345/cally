@@ -611,7 +611,7 @@ function Calling({ results, onShow, onCancel, }: {
       </div>
       <div className="center">
         <h1 style={{ fontSize: 28 }}>{isDemo ? t("Simulated shop conversations") : t("Calling shops for you")}</h1>
-        <p className="sub" style={{ fontSize: 16 }}>{t("About a minute. You can put your phone down.")}</p>
+        <p className="sub" style={{ fontSize: 16 }}>{t("About 30 seconds. You can put your phone down.")}</p>
       </div>
 
       {isDemo && <p className="simulation-notice">{t("Demo only: real shop listings, simulated conversations and prices. No shops are called.")}</p>}
