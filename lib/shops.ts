@@ -135,11 +135,11 @@ export const SHOP_DIRECTORY = MOCK_SHOPS.map(({ shop_name, phone, distance_km })
 
 /** When each mock call changes state, in ms from the start of the batch. */
 const MOCK_TIMELINE: Record<string, { talking: number; end: number }> = {
-  "Soi 11 Mobile": { talking: 3000, end: 42000 },
-  "Nana Phone Care": { talking: 5000, end: 51000 },
-  "Asok Screen Fix": { talking: 6500, end: 58000 },
-  "Terminal Fix Bar": { talking: 8500, end: 66000 },
-  "Sukhumvit Repair Hub": { talking: Infinity, end: 32000 },
+  "Soi 11 Mobile": { talking: 2000, end: 18000 },
+  "Nana Phone Care": { talking: 3000, end: 22000 },
+  "Asok Screen Fix": { talking: 4000, end: 25000 },
+  "Terminal Fix Bar": { talking: 5000, end: 30000 },
+  "Sukhumvit Repair Hub": { talking: Infinity, end: 15000 },
 };
 
 /* ---------- the three functions the UI uses ---------- */
